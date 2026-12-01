@@ -14,7 +14,6 @@ import jetbrains.buildServer.nuget.feedReader.NuGetPackageAttributes.NORMALIZED_
 import jetbrains.buildServer.serverSide.ProjectManager
 import jetbrains.buildServer.serverSide.SBuild
 import jetbrains.buildServer.serverSide.impl.LogUtil
-import jetbrains.buildServer.serverSide.metadata.BuildMetadataProvider
 import jetbrains.buildServer.serverSide.metadata.MetadataStorage
 import jetbrains.buildServer.serverSide.metadata.MetadataStorageWriter
 
@@ -26,9 +25,27 @@ class NuGetArtifactsMetadataProvider(private val myReset: ResponseCacheReset,
                                      private val myMetadataProvider: NuGetBuildMetadataProvider,
                                      private val myFeedsProvider: NuGetBuildFeedsProvider,
                                      private val myMetadataStorage: MetadataStorage,
-                                     private val myProjectManager: ProjectManager) : BuildMetadataProvider {
+                                     private val myProjectManager: ProjectManager) : CompatibleBuildMetadataProvider() {
 
     override fun getProviderId() = PackageConstants.NUGET_PROVIDER_ID
+
+    override fun isMetadataSupported(build: SBuild): Boolean {
+        if (myFeedSettings.isMetadataAlwaysSupported) {
+            return true
+        }
+
+        if (!myFeedSettings.isNuGetServerEnabled) {
+            // Reindex only to wipe stale entries
+            return myMetadataStorage.getBuildEntry(build.buildId, providerId).hasNext()
+        }
+
+        val targetFeeds = myFeedsProvider.getFeeds(build)
+        if (targetFeeds.isEmpty()) {
+            return false
+        }
+
+        return true
+    }
 
     override fun generateMedatadata(build: SBuild, store: MetadataStorageWriter) {
         if (!myFeedSettings.isNuGetServerEnabled) {

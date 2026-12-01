@@ -15,6 +15,7 @@ public class NuGetFeedConstants {
   public static final String PROP_NUGET_FEED_USE_CACHE = "teamcity.nuget.feed.use.cache";
   public static final String PROP_NUGET_FEED_CACHE_SIZE = "teamcity.nuget.feed.response.cache.size";
   public static final String PROP_NUGET_FEED_ENABLED = "teamcity.nuget.feed.enabled";
+  public static final String PROP_NUGET_FEED_METADATA_ALWAYS_SUPPORTED = "teamcity.nuget.feed.metadata.always.supported";
   public static final String PROP_NUGET_FEED_CACHED_SERVLETS = "teamcity.nuget.feed.cached.servlets";
   public static final String PROP_NUGET_FEED_MAX_REQUESTS = "teamcity.nuget.feed.requests.maxRequests";
   public static final String PROP_NUGET_FEED_REQUEST_PENDING_PROCESSING_TIMEOUT = "teamcity.nuget.feed.requests.pending.processing.timeout";

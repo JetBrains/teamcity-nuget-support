@@ -25,4 +25,10 @@ public interface NuGetServerSettings {
    * @return true if feed filters responses by target framework requested
    */
   boolean isFilteringByTargetFrameworkEnabled();
+
+  /**
+   * @return true if we need to emulate the old behavior for isMetadataSupported method (always return true)
+   * @since 2027.1
+   */
+  boolean isMetadataAlwaysSupported();
 }

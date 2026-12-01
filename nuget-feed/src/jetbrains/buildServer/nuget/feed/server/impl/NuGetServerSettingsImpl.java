@@ -16,11 +16,18 @@ public class NuGetServerSettingsImpl implements NuGetServerSettings {
   public NuGetServerSettingsImpl() {
   }
 
+  @Override
   public boolean isNuGetServerEnabled() {
     return TeamCityProperties.getBooleanOrTrue(NuGetFeedConstants.PROP_NUGET_FEED_ENABLED);
   }
 
+  @Override
   public boolean isFilteringByTargetFrameworkEnabled() {
     return TeamCityProperties.getBoolean(NuGetFeedConstants.PROP_NUGET_FEED_FILTER_TARGETFRAMEWORK);
+  }
+
+  @Override
+  public boolean isMetadataAlwaysSupported() {
+    return TeamCityProperties.getBoolean(NuGetFeedConstants.PROP_NUGET_FEED_METADATA_ALWAYS_SUPPORTED);
   }
 }
