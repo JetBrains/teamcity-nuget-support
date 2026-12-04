@@ -18,7 +18,7 @@
       "label": "Path to solution file",
       "scope": "#/properties/projects",
       "options": {
-        "onlyDirectories": false,
+        "pathType": "any",
         "description": "The path to Visual Studio solution file (.sln)"
       }
     },

@@ -18,7 +18,7 @@
       "label": "Packages",
       "scope": "#/properties/packages",
       "options": {
-        "onlyDirectories": false,
+        "pathType": "any",
         "multi": true,
         "description": "A newline-separated list of NuGet package files (.nupkg) to push to the NuGet feed. Wildcards are supported."
       }

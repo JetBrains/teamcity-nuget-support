@@ -18,7 +18,7 @@
       "label": "Specification files",
       "scope": "#/properties/paths",
       "options": {
-        "onlyDirectories": false,
+        "pathType": "any",
         "multi": true,
         "description": "Specify paths to .nuspec files and/or to Visual Studio project files (i.e. .csproj or .vbproj). MSBuild-style wildcards are supported"
       }
@@ -81,7 +81,7 @@
                     "label": "Path",
                     "scope": "#/properties/path",
                     "options": {
-                      "onlyDirectories": true,
+                      "pathType": "any",
                       "description": "The -BaseDirectory parameter value. Leave blank to use the build checkout directory"
                     }
                   }
