@@ -171,9 +171,11 @@
     <input type="hidden" name="publicKey" value="${publicKey}"/>
 
     <div class="popupSaveButtonsBlock">
-        <forms:submit label="Save" onclick="BS.Packages.AddRepositoryForm.submit(); return false;"/>
-        <forms:cancel onclick="BS.Packages.AddRepositoryForm.cancelDialog()" showdiscardchangesmessage="false"/>
+      <div class="dialogActions">
         <forms:saving id="newRepositoryProgress"/>
+        <forms:cancel href="#" onclick="BS.Packages.AddRepositoryForm.cancelDialog()" showdiscardchangesmessage="false"/>
+        <forms:submit label="Save" onclick="BS.Packages.AddRepositoryForm.submit(); return false;"/>
+      </div>
     </div>
 </bs:modalDialog>
 
