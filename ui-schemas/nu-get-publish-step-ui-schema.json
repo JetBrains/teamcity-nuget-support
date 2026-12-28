@@ -1,6 +1,10 @@
 {
   "title": "NuGet Publish",
   "description": "Pushes and publishes NuGet package to a given feed",
+  "options": {
+    "group": "nuget",
+    "titleInGroup": "Publish"
+  },
   "type": "VerticalLayout",
   "elements": [
     {

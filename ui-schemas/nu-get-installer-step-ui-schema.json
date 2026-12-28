@@ -1,6 +1,10 @@
 {
   "title": "NuGet Installer",
   "description": "Installs and updates missing NuGet packages",
+  "options": {
+    "group": "nuget",
+    "titleInGroup": "Installer"
+  },
   "type": "VerticalLayout",
   "elements": [
     {

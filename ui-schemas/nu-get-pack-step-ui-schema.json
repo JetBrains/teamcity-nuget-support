@@ -1,6 +1,10 @@
 {
   "title": "NuGet Pack",
   "description": "Creates a NuGet package from a given spec file",
+  "options": {
+    "group": "nuget",
+    "titleInGroup": "Pack"
+  },
   "type": "VerticalLayout",
   "elements": [
     {
