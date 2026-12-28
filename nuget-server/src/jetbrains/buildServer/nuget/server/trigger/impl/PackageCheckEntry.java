@@ -114,7 +114,7 @@ public class PackageCheckEntry implements CheckablePackage {
       myRemoveTime = now + myRemoveInterval;
     }
 
-    //avoid checking errorneous requiests
+    //avoid checking erroneous requests
     if (result.getError() != null) {
       myNextCheckTime = now + myRemoveInterval + myCheckInterval;
     }

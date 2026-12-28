@@ -21,7 +21,7 @@ public enum PackagesInstallMode {
   VIA_RESTORE(NUGET_USE_RESTORE_COMMAND_RESTORE_MODE),
 
   /**
-   * This methos must call a NuGet udpate command per packages.config
+   * This method must call a NuGet update command per packages.config
    */
   VIA_INSTALL(NUGET_USE_RESTORE_COMMAND_INSTALL_MODE),
   ;

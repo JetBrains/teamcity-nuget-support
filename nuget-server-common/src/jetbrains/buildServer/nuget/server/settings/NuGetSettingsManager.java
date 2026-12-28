@@ -11,7 +11,7 @@ import org.jetbrains.annotations.NotNull;
  */
 public interface NuGetSettingsManager {
   /**
-   * This method is called to read settings. Synchronious.
+   * This method is called to read settings. Synchronous.
    * @param component component to read settings for
    * @param action action to be called for settings snapshot
    * @param <T> type parameter of return type from action
@@ -20,7 +20,7 @@ public interface NuGetSettingsManager {
   <T> T readSettings(@NotNull final NuGetSettingsComponent component, @NotNull Func<NuGetSettingsReader, T> action);
 
   /**
-   * This method is called to write settings. Synchronious.
+   * This method is called to write settings. Synchronous.
    * @param component component to write settings for
    * @param action action to be called for settings snapshot
    * @param <T> type parameter of return type from action

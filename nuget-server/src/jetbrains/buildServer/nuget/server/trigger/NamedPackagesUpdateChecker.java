@@ -42,7 +42,7 @@ public class NamedPackagesUpdateChecker implements TriggerUpdateChecker {
       result = myPackageChangesManager.checkPackage(checkRequest);
       //no change available
     } catch (Throwable t) {
-      LOG.warnAndDebugDetails("Failed to ckeck changes for package: " + checkRequest.getPackage().getPackageId() + ". " + t.getMessage(), t);
+      LOG.warnAndDebugDetails("Failed to check changes for package: " + checkRequest.getPackage().getPackageId() + ". " + t.getMessage(), t);
       result = CheckResult.failed(t.getMessage());
     }
 
@@ -59,7 +59,7 @@ public class NamedPackagesUpdateChecker implements TriggerUpdateChecker {
 
     if (LOG.isDebugEnabled()) {
       LOG.debug("Package: " + checkRequest.getPackage().toString());
-      LOG.debug("Recieved packages hash: " + newHash);
+      LOG.debug("Received packages hash: " + newHash);
       LOG.debug("          old hash was: " + oldHash);
     }
 

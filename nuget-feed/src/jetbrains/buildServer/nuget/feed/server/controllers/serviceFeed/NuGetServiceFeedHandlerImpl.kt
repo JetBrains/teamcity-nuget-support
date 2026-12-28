@@ -14,7 +14,7 @@ class NuGetServiceFeedHandlerImpl(
 
     override fun handleRequest(context: NuGetServiceFeedHandlerContext, request: HttpServletRequest, response: HttpServletResponse) {
         if (!"put".equals(request.method, true)) {
-            LOG.warn("Unsuported request to service feed: ${WebUtil.getRequestDump(request)}|${request.requestURI}")
+            LOG.warn("Unsupported request to service feed: ${WebUtil.getRequestDump(request)}|${request.requestURI}")
             response.sendError(HttpServletResponse.SC_METHOD_NOT_ALLOWED, UNSUPPORTED_REQUEST)
             return
         }

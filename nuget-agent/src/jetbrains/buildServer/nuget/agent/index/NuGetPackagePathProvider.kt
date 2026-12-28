@@ -10,7 +10,7 @@ class NuGetPackagePathProvider(private val extensions: ExtensionHolder) {
             return fileName
         }
 
-        // We should not index packages withing archives
+        // We should not index packages within archives
         if (targetPath.contains(ARCHIVE_PATH_SEPARATOR) ||
             extensions.getExtensions(ArchivePreprocessor::class.java).any { it.shouldProcess(targetPath) }) {
             return null

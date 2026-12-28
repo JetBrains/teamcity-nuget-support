@@ -47,13 +47,13 @@ public interface CommandFactory {
 
   public interface Callback<T> {
     /**
-     * Called with generated arguments to crate execurable instance or run command
+     * Called with generated arguments to create executable instance or run command
      * @param program program to run
      * @param workingDir working firectory of program
      * @param argz arguments array
      * @param additionalEnvironment environment variables that has to be added
      * @return some result object depending of caller's desire
-     * @throws RunBuildException if failed to create/execure command
+     * @throws RunBuildException if failed to create/execute command
      */
     @NotNull
     T createCommand(@NotNull File program,

@@ -55,9 +55,9 @@ public class NuGetFeedInMemoryEdmGenerator extends InMemoryEdmGenerator {
         }
       }
       if(setFuncImports)
-        LOG.debug("NuGet API v2 function imports were setted up successfully.");
+        LOG.debug("NuGet API v2 function imports were set up successfully.");
       else
-        LOG.warn("NuGet API v2 function imports were NOT setted up.");
+        LOG.warn("NuGet API v2 function imports were NOT set up.");
     }
     return edmBuilder;
   }

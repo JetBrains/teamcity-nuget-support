@@ -87,7 +87,7 @@
       </div>
       <props:checkboxProperty name="${ib.noCacheKey}"/>
       <label for="${ib.noCacheKey}">Disable looking up packages from local machine cache</label>
-      <span class="smallNote">Equivalent to the <em>-NoCache</em> NuGet.exe commanline argument</span>
+      <span class="smallNote">Equivalent to the <em>-NoCache</em> NuGet.exe command line argument</span>
     </td>
   </tr>
   <tr class="advancedSetting">

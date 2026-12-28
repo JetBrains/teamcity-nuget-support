@@ -130,7 +130,7 @@ class NuGetFeedController(web: WebControllerManager,
                     myRequestSemaphore.release()
                 }
             } else {
-                LOG.warn("Could not start to process NuGet reqest during $timeout sec, request: ${WebUtil.getRequestDump(request)}|${request.requestURI}")
+                LOG.warn("Could not start to process NuGet request during $timeout sec, request: ${WebUtil.getRequestDump(request)}|${request.requestURI}")
                 response.sendError(HttpServletResponse.SC_REQUEST_TIMEOUT, REQUEST_TIMEOUT)
             }
         } finally {
