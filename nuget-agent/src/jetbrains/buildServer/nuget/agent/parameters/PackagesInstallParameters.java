@@ -12,7 +12,7 @@ import org.jetbrains.annotations.NotNull;
  */
 public interface PackagesInstallParameters extends NuGetFetchParametersHolder {
   /**
-   * @return true if pacakges are expected to be installed
+   * @return true if packages are expected to be installed
    *         without version
    *         numbers in directory names
    */

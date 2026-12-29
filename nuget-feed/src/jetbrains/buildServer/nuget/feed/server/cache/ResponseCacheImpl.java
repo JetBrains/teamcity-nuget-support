@@ -47,7 +47,7 @@ public class ResponseCacheImpl implements ResponseCache {
       LOG.debug("Resetting packages cache");
       myCache.invalidateAll();
     } finally {
-      LOG.debug("Resetted packages cache");
+      LOG.debug("Reset packages cache");
     }
   }
 

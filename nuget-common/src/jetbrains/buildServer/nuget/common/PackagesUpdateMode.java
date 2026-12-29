@@ -16,7 +16,7 @@ public enum PackagesUpdateMode {
   FOR_SLN("sln"),
 
   /**
-   * This methos must call a NuGet udpate command per packages.config
+   * This method must call a NuGet update command per packages.config
    */
   FOR_EACH_PACKAGES_CONFIG("perConfig"),
   ;

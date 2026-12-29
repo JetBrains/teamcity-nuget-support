@@ -42,7 +42,7 @@ public class AvailableOnDistNugetOrg implements AvailableToolsFetcher {
     try {
       int status = client.executeMethod(post);
       if (status != HttpStatus.SC_OK)
-        return FetchAvailableToolsResult.createError(String.format("Recieved http status %d when fetching available nuget.exe versions from %s", status, DIST_NUGET_ORG_URL));
+        return FetchAvailableToolsResult.createError(String.format("Received http status %d when fetching available nuget.exe versions from %s", status, DIST_NUGET_ORG_URL));
 
       final String respText = post.getResponseBodyAsString();
       final Gson gson = new Gson();

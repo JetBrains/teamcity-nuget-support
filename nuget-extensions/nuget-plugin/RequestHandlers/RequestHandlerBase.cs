@@ -75,7 +75,7 @@ namespace JetBrains.TeamCity.NuGet.RequestHandlers
       }
       catch (Exception ex)
       {
-        Logger.Log(LogLevel.Verbose, $"Exception occured during handling '{message.Method}' '{message.RequestId}'. Time elapsed in ms: {timer.ElapsedMilliseconds}. Shutting down: {Program.IsShuttingDown}. Exception: {ex}");
+        Logger.Log(LogLevel.Verbose, $"Exception occurred during handling '{message.Method}' '{message.RequestId}'. Time elapsed in ms: {timer.ElapsedMilliseconds}. Shutting down: {Program.IsShuttingDown}. Exception: {ex}");
         throw;
       }
       finally

@@ -106,13 +106,13 @@
   </tr>
 </l:settingsGroup>
 
-<l:settingsGroup title="Additionals Parameters" className="advancedSetting">
+<l:settingsGroup title="Additional Parameters" className="advancedSetting">
 
   <tr class="advancedSetting">
     <th><label for="${ib.packExcludePatterns}">Exclude files: </label></th>
     <td>
       <props:multilineProperty name="${ib.packExcludePatterns}" linkTitle="Exclude files" cols="60" rows="5" />
-      <span class="smallNote">Exclude files when creating a package. Equavalent to the NuGet.exe <em>-Exclude</em> argument</span>
+      <span class="smallNote">Exclude files when creating a package. Equivalent to the NuGet.exe <em>-Exclude</em> argument</span>
       <span id="error_${ib.packExcludePatterns}" class="error"></span>
     </td>
   </tr>

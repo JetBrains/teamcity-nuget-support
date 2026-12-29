@@ -108,7 +108,7 @@ public class NuGetServerToolPreProcessor extends ServerToolPreProcessorAdapter {
     LOG.debug("Default NuGet tool version resolved is " + defaultNuGetVersion);
 
     myDefaultToolVersions.setDefaultVersion(new SimpleInstalledToolVersion(new SimpleToolVersion(nugetToolType, defaultNuGetVersion, defaultNuGetToolIdNormalized), null, null, null), rootProject);
-    LOG.debug("Succesfully restore NuGet default version " + defaultNuGetVersion);
+    LOG.debug("Successfully restored NuGet default version " + defaultNuGetVersion);
   }
 
   private void moveOldInstalledNugets() throws ToolException {
@@ -128,7 +128,7 @@ public class NuGetServerToolPreProcessor extends ServerToolPreProcessorAdapter {
         try {
           FileUtil.copy(oldLocation, newLocation);
           FileUtil.delete(oldLocation);
-          LOG.debug(String.format("Succesfully moved nupkg from %s to %s", oldLocation, newLocation));
+          LOG.debug(String.format("Successfully moved nupkg from %s to %s", oldLocation, newLocation));
         } catch (IOException e) {
           throw new ToolException(String.format("Failed to move nupkg from %s to %s", oldLocation, newLocation), e);
         }

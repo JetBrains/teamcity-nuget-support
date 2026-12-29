@@ -117,7 +117,7 @@ public class PackRunner extends NuGetRunnerBase {
       protected BuildFinishedStatus waitForImpl() throws RunBuildException {
         LOG.debug("Created packages to publish as artifacts: " + createdPackages);
         if (createdPackages.isEmpty()) {
-          runningBuild.getBuildLogger().warning("No new package files were created. Nothing to publish as artifacs.");
+          runningBuild.getBuildLogger().warning("No new package files were created. Nothing to publish as artifacts.");
         } else {
           runningBuild.getBuildLogger().message("Uploading created packages to build artifacts: " + filesList(createdPackages));
           if (runningBuild.isPersonal()) {

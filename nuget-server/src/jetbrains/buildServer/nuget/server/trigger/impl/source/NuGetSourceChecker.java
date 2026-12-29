@@ -15,7 +15,7 @@ import java.util.Collection;
 public interface NuGetSourceChecker {
   /**
    * Checks all package sources from the collection.
-   * Mehod returns only packages with sources that are accessible.
+   * Method returns only packages with sources that are accessible.
    * All other sources will be updated by the checker.
    *
    * @param allPackages all packages to check

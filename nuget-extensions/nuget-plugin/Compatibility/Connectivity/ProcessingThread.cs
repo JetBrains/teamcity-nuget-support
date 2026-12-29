@@ -81,7 +81,7 @@ namespace JetBrains.TeamCity.NuGet.Compatibility.Connectivity
             }
             catch (Exception ex)
             {
-              _logger.Log(LogLevel.Verbose, $"Exception occured during processing task #{task.Id}. Exception: {ex}", false);
+              _logger.Log(LogLevel.Verbose, $"Exception occurred during processing task #{task.Id}. Exception: {ex}", false);
             }
           }
           else
@@ -91,7 +91,7 @@ namespace JetBrains.TeamCity.NuGet.Compatibility.Connectivity
         }
         catch (Exception ex)
         {
-          _logger.Log(LogLevel.Verbose, $"Exception occured in processing thread. Exception: {ex}", false);
+          _logger.Log(LogLevel.Verbose, $"Exception occurred in processing thread. Exception: {ex}", false);
         }
       }
     }

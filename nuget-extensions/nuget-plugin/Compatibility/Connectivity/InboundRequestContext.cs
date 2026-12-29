@@ -107,7 +107,7 @@ namespace JetBrains.TeamCity.NuGet.Compatibility.Connectivity
       }
       catch (Exception ex)
       {
-        _logger.Log(LogLevel.Error, $"Exception occured while processing inbound response for method '{_request.Method}', request ID: {_request.RequestId}: {ex.Message}", false);
+        _logger.Log(LogLevel.Error, $"Exception occurred while processing inbound response for method '{_request.Method}', request ID: {_request.RequestId}: {ex.Message}", false);
         await _dispatcher.SendFaultResponseAsync(_request, ex).ConfigureAwait(false);
       }
     }
